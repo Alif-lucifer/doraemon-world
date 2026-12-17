@@ -4,6 +4,8 @@ Doraemon World is a fan website about the Japanese manga and anime series Doraem
 
 The site is built with plain HTML and CSS. It does not use JavaScript or any framework.
 
+**Live site:** [doraemon-world-eta.vercel.app](https://doraemon-world-eta.vercel.app/)
+
 ## Pages
 
 | Page | File | What it shows |
